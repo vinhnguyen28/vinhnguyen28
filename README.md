@@ -17,7 +17,7 @@
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
 ```csharp
 public class Vinh : Developer
@@ -45,7 +45,7 @@ public class Vinh : Developer
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <h4 align="center">Languages & Frameworks</h4>
 <p align="center">
@@ -68,7 +68,7 @@ public class Vinh : Developer
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=vinhnguyen28&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
@@ -79,13 +79,13 @@ public class Vinh : Developer
   <img src="https://streak-stats.demolab.com?user=vinhnguyen28&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-## 🐍 Contribution Graph
+## Contribution Graph
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vinhnguyen28/vinhnguyen28/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vinhnguyen28/vinhnguyen28/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/vinhnguyen28/vinhnguyen28/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img alt="3D contribution graph" src="./profile-3d-contrib/profile-night-rainbow.svg" />
   </picture>
 </p>
 
