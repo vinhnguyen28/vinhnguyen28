@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there, I'm Vinh! 👋
 
-<!--
-**vinhnguyen28/vinhnguyen28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science / IT Student based in HCMC, Vietnam 🇻🇳 | Full-stack builder (.NET / TypeScript) & IoT tinkerer.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🔭 Currently working on **full-stack web & desktop applications** and **ESP32 / HomeKit IoT projects**.
+- 🌱 Diving deeper into **ASP.NET Core, Docker, cloud architecture, and AI API integrations**.
+- 💬 Ask me about **C#, .NET, WPF, SignalR, SQL Server, or self-hosting with Raspberry Pi**.
+- 🌐 Personal site: [nqvinh.id.vn](https://nqvinh.id.vn)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+**Languages & Frameworks**
+![Tech Stack](https://skillicons.dev/icons?i=cs,dotnet,cpp,c,ts,js,html,css)
+
+**Databases, Tools & Hardware**
+![Tools](https://skillicons.dev/icons?i=postgres,docker,git,github,vscode,raspberrypi,apple)
+
+## 📊 GitHub Stats
+
+![Vinh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=vinhnguyen28&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vinhnguyen28&layout=compact&theme=tokyonight&hide_border=true)
+
+## 🔗 Links
+[![Website](https://img.shields.io/badge/Website-nqvinh.id.vn-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://nqvinh.id.vn)
+[![GitHub](https://img.shields.io/badge/GitHub-vinhnguyen28-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vinhnguyen28)
