@@ -19,12 +19,29 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **CS / IT student** based in **Ho Chi Minh City, Vietnam 🇻🇳**, who enjoys building full-stack apps and tinkering with IoT.
+```csharp
+public class Vinh : Developer
+{
+    public string Location  => "Ho Chi Minh City, Vietnam 🇻🇳";
+    public string Role      => "CS / IT Student · Full-stack Builder · IoT Tinkerer";
 
-- 🔭 **Building:** full-stack web & desktop applications, ESP32 / HomeKit IoT projects
-- 🌱 **Learning:** ASP.NET Core, Docker, cloud architecture, AI API integrations
-- 💬 **Ask me about:** C#, .NET, WPF, SignalR, SQL Server, self-hosting with Raspberry Pi
-- 🌐 **Website:** [nqvinh.id.vn](https://nqvinh.id.vn)
+    public string[] Building => new[]
+    {
+        "Full-stack web & desktop applications",
+        "ESP32 / HomeKit IoT projects"
+    };
+
+    public string[] Learning => new[]
+    {
+        "ASP.NET Core", "Docker", "Cloud architecture", "AI API integrations"
+    };
+
+    public string[] AskMeAbout => new[]
+    {
+        "C#", ".NET", "WPF", "SignalR", "SQL Server", "Self-hosting with Raspberry Pi"
+    };
+}
+```
 
 ---
 
@@ -51,7 +68,7 @@ I'm a **CS / IT student** based in **Ho Chi Minh City, Vietnam 🇻🇳**, who e
 
 ---
 
-## GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=vinhnguyen28&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
@@ -62,8 +79,14 @@ I'm a **CS / IT student** based in **Ho Chi Minh City, Vietnam 🇻🇳**, who e
   <img src="https://streak-stats.demolab.com?user=vinhnguyen28&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
+## 🐍 Contribution Graph
+
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vinhnguyen28&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vinhnguyen28/vinhnguyen28/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vinhnguyen28/vinhnguyen28/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/vinhnguyen28/vinhnguyen28/output/github-snake-dark.svg" />
+  </picture>
 </p>
 
 ---
