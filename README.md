@@ -1,5 +1,5 @@
 # Hi there, I'm Vinh! 👋
-
+![Profile Views](https://komarev.com/ghpvc/?username=vinhnguyen28&color=blueviolet&style=flat-square&label=PROFILE+VIEWS)
 Computer Science / IT Student based in HCMC, Vietnam 🇻🇳 | Full-stack builder (.NET / TypeScript) & IoT tinkerer.
 
 ## 🚀 About Me
