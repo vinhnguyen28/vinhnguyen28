@@ -17,34 +17,6 @@
 
 ---
 
-## About Me
-
-```csharp
-public class Vinh : Developer
-{
-    public string Location  => "Ho Chi Minh City, Vietnam 🇻🇳";
-    public string Role      => "CS / IT Student · Full-stack Builder · IoT Tinkerer";
-
-    public string[] Building => new[]
-    {
-        "Full-stack web & desktop applications",
-        "ESP32 / HomeKit IoT projects"
-    };
-
-    public string[] Learning => new[]
-    {
-        "ASP.NET Core", "Docker", "Cloud architecture", "AI API integrations"
-    };
-
-    public string[] AskMeAbout => new[]
-    {
-        "C#", ".NET", "WPF", "SignalR", "SQL Server", "Self-hosting with Raspberry Pi"
-    };
-}
-```
-
----
-
 ## Tech Stack
 
 <h4 align="center">Languages & Frameworks</h4>
@@ -68,34 +40,6 @@ public class Vinh : Developer
 
 ---
 
-## GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vinhnguyen28&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinhnguyen28&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vinhnguyen28&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
-## Contribution Graph
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-    <img alt="3D contribution graph" src="./profile-3d-contrib/profile-night-rainbow.svg" />
-  </picture>
-</p>
-
----
-
 <p align="center">
   <i>“Build things, break things, learn things.”</i>
-</p>
-
-<!-- Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:3d59a1,100:1a1b27&height=120&section=footer" alt="footer" />
 </p>
